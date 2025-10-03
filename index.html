@@ -1,11 +1,70 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Ahmad Jefry Syarifulloh — Personal</title>
+	<meta name="description" content="Situs sederhana Ahmad Jefry Syarifulloh — buat teman-teman mengenal dan menghubungi saya.">
+	<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="brand" href="index.html">Ahmad Jefry S.</a>
+			<nav class="nav" id="main-nav" aria-label="Main navigation">
+				<button id="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+				<ul id="nav-list">
+					<li><a href="#home">Home</a></li>
+					<li><a href="#about">Tentang</a></li>
+					<li><a href="contact..html">Kontak</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section id="home" class="hero">
+			<div class="container">
+				<h1>Halo — saya Ahmad Jefry Syarifulloh</h1>
+				<p class="lead">Selamat datang di situs sederhana saya. Ini dibuat supaya teman-teman bisa mengenal dan menghubungi saya dengan mudah.</p>
+				<p class="actions">
+					<a class="btn" href="contact..html">Hubungi saya</a>
+					<a class="btn secondary" href="#about">Tentang saya</a>
+				</p>
+			</div>
+		</section>
+
+		<section id="about" class="about">
+			<div class="container">
+				<h2>Tentang Saya</h2>
+				<p>Nama: <strong>Ahmad Jefry Syarifulloh</strong></p>
+				<p>Saya seorang pelajar / praktikan pemrograman web yang sedang belajar membuat halaman sederhana. Di sini saya menaruh informasi singkat supaya teman-teman dapat mengenal dan menghubungi saya dengan mudah.</p>
+
+				<ul class="info-list">
+					<li><strong>Email:</strong> <span id="email">ahmad.jefry@example.com</span> <button class="small" id="copy-email">Salin</button></li>
+					<li><strong>Lokasi:</strong> Indonesia</li>
+					<li><strong>Hobi:</strong> Coding, musik, membaca</li>
+				</ul>
+			</div>
+		</section>
+
+		<section class="links container">
+			<h3>Bagikan halaman ini</h3>
+			<p>Teman-teman bisa membuka atau menyalin link halaman ini:</p>
+			<ul>
+				<li><a href="index.html" target="_blank" rel="noopener">Buka halaman utama</a></li>
+				<li><a href="contact..html" target="_blank" rel="noopener">Halaman kontak</a></li>
+				<li>Salin link: <input id="page-url" readonly aria-label="URL halaman" value=""> <button id="copy-url">Salin URL</button></li>
+			</ul>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>© <span id="year"></span> Ahmad Jefry Syarifulloh — Dibuat untuk teman-teman</p>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
 </body>
 </html>

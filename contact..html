@@ -1,0 +1,65 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Kontak — Ahmad Jefry S.</title>
+	<meta name="description" content="Hubungi Ahmad Jefry Syarifulloh — formulir kontak sederhana.">
+	<link rel="stylesheet" href="style.css">
+	<style>
+		/* minimal override for the contact page when opened directly */
+		.form-card { max-width: 640px; margin: 1rem auto; }
+	</style>
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="brand" href="index.html">Ahmad Jefry S.</a>
+			<nav class="nav" id="main-nav" aria-label="Main navigation">
+				<button id="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+				<ul id="nav-list">
+					<li><a href="index.html#home">Home</a></li>
+					<li><a href="index.html#about">Tentang</a></li>
+					<li><a href="contact..html">Kontak</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="container">
+			<div class="form-card">
+				<h1>Hubungi saya</h1>
+				<p>Isi formulir di bawah ini. Ini hanya contoh statis — pesan akan muncul di layar saja.</p>
+
+				<form id="contact-form">
+					<label for="name">Nama</label>
+					<input type="text" id="name" name="name" required>
+
+					<label for="email">Email</label>
+					<input type="email" id="email-field" name="email" required>
+
+					<label for="message">Pesan</label>
+					<textarea id="message" name="message" rows="6" required></textarea>
+
+					<p class="form-actions">
+						<button type="submit" class="btn">Kirim</button>
+						<button type="reset" class="btn secondary">Reset</button>
+					</p>
+				</form>
+
+				<div id="form-result" role="status" aria-live="polite" class="form-result"></div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>© <span id="year">2025</span> Ahmad Jefry Syarifulloh</p>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
